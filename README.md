@@ -123,7 +123,7 @@ bash scripts/smoke.sh                      # сквозной прогон се�
 
 Релизы (`v*`) собираются из тега и содержат контрольные суммы и подтверждение происхождения: `gh attestation verify ledgerd-v0.1.1-linux-amd64.tar.gz --repo Oleg4311/ledger-double-entry`.
 
-Лицензия: MIT. Сделано с помощью Claude.
+Лицензия: MIT.
 
 ---
 
@@ -136,4 +136,4 @@ bash scripts/smoke.sh                      # сквозной прогон се�
 - **Verification**: a model-based property test (rapid) runs random operation sequences against the real ledger and an in-memory model and compares balances and error classes after every step; concurrency tests (40 duplicate requests post once; money is conserved under 16 concurrent workers); `Verify` reconciles balances from entries and catches tampering. CI runs `-race` on PostgreSQL 14/16/17.
 - ≈ 4,400 transfers/s locally, 1,400–3,200 on shared CI runners (see "Производительность"); no auth in `ledgerd` — run it behind your gateway.
 
-MIT licensed. Built with Claude.
+MIT licensed.
